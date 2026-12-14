@@ -10,14 +10,14 @@ import { X402_ENABLED, buildX402Challenge, facilitatorInfo, type X402Challenge }
 const SERVER_URL = (process.env.SERVER_URL ?? "https://california-conditions.vercel.app").replace(/\/+$/, "");
 
 export const TOOL_DESCRIPTIONS: Record<string, string> = {
-  get_weather: "5-day California forecast, UV index, wind, sunrise/sunset.",
-  get_surf_conditions: "Wave height, period, direction + 3-day surf forecast.",
-  get_trail_status: "NPS alerts and state trail closures.",
-  get_wildfire_status: "Wildfire danger and Red Flag warnings from NWS fire-weather alerts.",
-  get_ocean_safety: "Box jellyfish, rip currents, NOAA marine alerts.",
-  get_full_briefing: "All five data sources combined — best value.",
-  search_restaurants: "Find restaurants by location, cuisine, price, open-now.",
-  get_restaurant_details: "Full hours, reviews, photos for a restaurant.",
+  get_weather: "California weather today and 5-day forecast: current temperature_f, conditions, wind_mph and direction, humidity_pct, uv_index, sunrise and sunset, plus daily high/low, UV max and precipitation probability for 5 days. Covers 10 regions from San Diego and Los Angeles to San Francisco, the North Coast and Lake Tahoe. For trip, beach-day and itinerary planning. Pay per call in USDC on Base — no API key, no account.",
+  get_surf_conditions: "California surf report today: wave_height_ft range, swell period and direction, water_temp_f, wind speed/direction, a surf rating, station and observed_at, plus a 3-day forecast of max wave height and swell period. Covers 10 regions from San Diego to the North Coast, plus Lake Tahoe. For deciding where and when to surf or swim. Pay per call in USDC on Base — no API key, no account.",
+  get_trail_status: "California national park trail closures and alerts today: status (open or closures_in_effect), park codes covered, and closures/alerts with title, category, description, url and updated date. Covers park units near San Diego, Los Angeles, Ventura, Santa Barbara, Monterey, San Francisco and the North Coast. For hike and park-visit planning. Pay per call in USDC on Base — no API key, no account.",
+  get_wildfire_status: "California wildfire conditions today: fire_danger_level (low to extreme), red_flag_warning and fire_weather_watch flags, active fire, smoke and air-quality alerts with severity, areas and expiry, plus a plain-language summary. Covers 10 regions from San Diego and Los Angeles to San Francisco, the North Coast and Lake Tahoe. For fire-weather safety and travel decisions. Pay per call in USDC on Base — no API key, no account.",
+  get_ocean_safety: "California beach and ocean safety today: hazard_level, rip_current_risk, swimming_conditions, advisory flag equivalent, active surf/marine alerts, and measured surf wave height, period, direction and water temperature at a reference beach. Covers 10 regions from San Diego to the North Coast, plus Lake Tahoe. For deciding if it is safe to swim. Pay per call in USDC on Base — no API key, no account.",
+  get_full_briefing: "California conditions briefing today in one call: a summary plus weather, surf, ocean safety, wildfire danger and sunrise/sunset sections, with complete/unavailable flags naming any missing section. Covers 10 regions from San Diego and Los Angeles to San Francisco, the North Coast and Lake Tahoe. For one-shot trip, beach and itinerary planning. Pay per call in USDC on Base — no API key, no account.",
+  search_restaurants: "Best restaurants in a California city today: up to 10 results with place_id, name, cuisine, address area, rating, review_count, price_range and open_now. Search any California location (e.g. Santa Monica, La Jolla, Napa) and filter by cuisine, price ($-$$$$) and open now. For dining recommendations and itinerary planning. Pay per call in USDC on Base — no API key, no account.",
+  get_restaurant_details: "California restaurant details by place_id: name, cuisine, address, phone, website, opening hours by weekday, rating, review_count, price_range and whether reservations are accepted. Use a place_id from restaurant search for any California restaurant. For verifying hours and contact details before booking or going. Pay per call in USDC on Base — no API key, no account.",
 };
 
 // Canonical payable resource for a tool: its live /gpt/* endpoint, which
