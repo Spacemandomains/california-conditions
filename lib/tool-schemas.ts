@@ -391,7 +391,7 @@ export const TOOL_OUTPUT_EXAMPLES: Record<string, Record<string, unknown>> = {
     sunrise: "06:03",
     sunset: "19:12",
     forecast: [{ date: "2026-07-28", conditions: "Light drizzle", high_f: 85.6, low_f: 74, uv_index_max: 9.2, precip_probability_pct: 95 }],
-    source: "Open-Meteo",
+    source: "WeatherAPI.com",
     updated_at: "2026-07-28T18:00:00Z",
   },
   get_surf_conditions: {
@@ -404,7 +404,7 @@ export const TOOL_OUTPUT_EXAMPLES: Record<string, Record<string, unknown>> = {
     wind: { speed_mph: 2.8, direction: "NNW" },
     rating: "Excellent — large groundswell",
     station: "46253 (San Pedro South)",
-    sources: ["NOAA NDBC", "Open-Meteo Marine"],
+    sources: ["NOAA NDBC", "WeatherAPI.com Marine"],
     updated_at: "2026-07-28T18:00:00Z",
   },
   get_wildfire_status: {
@@ -449,7 +449,7 @@ export const TOOL_OUTPUT_EXAMPLES: Record<string, Record<string, unknown>> = {
     golden_hour_evening: "18:03–19:03",
     day_length_hours: 13.15,
     timezone: "America/Los_Angeles",
-    source: "Open-Meteo",
+    source: "WeatherAPI.com",
   },
   get_moon_phase: {
     date: "2026-07-28",
